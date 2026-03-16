@@ -1,0 +1,84 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+
+/* animated gradient background */
+background-image:url("../static/image.jpg");
+background: linear-gradient(270deg,#ff416c,#ff4b2b,#ff758c,#ff7eb3);
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat ;
+animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* card container */
+
+.container{
+background:white;
+padding:40px;
+width:350px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+/* heading */
+
+h1{
+color:#ff4b2b;
+margin-bottom:20px;
+}
+
+/* form layout */
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+/* input fields */
+
+input{
+padding:10px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+/* button */
+
+button{
+margin-top:15px;
+padding:12px;
+background:#ff4b2b;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#e63b20;
+}
+
+/* result */
+
+.result{
+margin-top:15px;
+padding:10px;
+background:#ffe5ec;
+border-radius:8px;
+color:#b00020;
+}
